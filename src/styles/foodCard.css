@@ -1,0 +1,80 @@
+.food-card{
+    background:#1c1c26;
+    border-radius:16px;
+    overflow:hidden;
+    border:1px solid #2f2f39;
+    transition:.3s;
+}
+
+.food-card:hover{
+    transform:translateY(-5px);
+}
+
+.food-image{
+    position:relative;
+}
+
+.food-image img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+}
+
+.veg-tag,
+.nonveg-tag{
+    position:absolute;
+    top:12px;
+    right:12px;
+    padding:6px 12px;
+    border-radius:20px;
+    font-size:13px;
+}
+
+.veg-tag{
+    background:#17361e;
+    color:#7cf08b;
+}
+
+.nonveg-tag{
+    background:#4d1818;
+    color:#ff8a8a;
+}
+
+.food-content{
+    padding:18px;
+}
+
+.category{
+    color:#f97316;
+    text-transform:uppercase;
+    font-size:13px;
+    font-weight:600;
+}
+
+.food-content h3{
+    color:white;
+    margin:10px 0;
+}
+
+.description{
+    color:#b8b8b8;
+    font-size:14px;
+    line-height:1.5;
+    min-height:45px;
+}
+
+.servings{
+    color:#9ca3af;
+    margin:12px 0;
+}
+
+.details-btn{
+    display:block;
+    text-align:center;
+    background:#f97316;
+    color:white;
+    padding:12px;
+    border-radius:10px;
+    text-decoration:none;
+    font-weight:600;
+}

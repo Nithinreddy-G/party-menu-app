@@ -1,0 +1,80 @@
+.saved-card{
+    background:#1b1b24;
+    border:1px solid #2f2f39;
+    border-radius:16px;
+    overflow:hidden;
+}
+
+.saved-image{
+    position:relative;
+}
+
+.saved-image img{
+    width:100%;
+    height:190px;
+    object-fit:cover;
+}
+
+.veg-tag,
+.nonveg-tag{
+    position:absolute;
+    top:12px;
+    right:12px;
+    padding:6px 12px;
+    border-radius:20px;
+    font-size:12px;
+    font-weight:600;
+}
+
+.veg-tag{
+    background:#2d6a4f;
+    color:white;
+}
+
+.nonveg-tag{
+    background:#b00020;
+    color:white;
+}
+
+.saved-content{
+    padding:18px;
+}
+
+.saved-category{
+    color:#f97316;
+    font-size:12px;
+    font-weight:700;
+    margin-bottom:10px;
+}
+
+.saved-content h3{
+    color:white;
+    margin:0 0 10px;
+}
+
+.saved-description{
+    color:#b8b8b8;
+    line-height:1.6;
+    min-height:50px;
+}
+
+.saved-servings{
+    color:#9ca3af;
+    margin:18px 0;
+}
+
+.remove-btn{
+    width:100%;
+    background:transparent;
+    color:#ef4444;
+    border:1px solid #ef4444;
+    border-radius:10px;
+    padding:12px;
+    cursor:pointer;
+    font-weight:600;
+}
+
+.remove-btn:hover{
+    background:#ef4444;
+    color:white;
+}

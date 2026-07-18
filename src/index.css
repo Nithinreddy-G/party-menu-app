@@ -1,0 +1,18 @@
+body {
+    margin: 0;
+    font-family: Inter, Arial, sans-serif;
+    background: #0f0f13;
+    color: white;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+a {
+    text-decoration: none;
+}
+
+button {
+    font-family: inherit;
+}

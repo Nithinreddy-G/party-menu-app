@@ -1,0 +1,82 @@
+.filter-container{
+    background:#1b1b24;
+    border:1px solid #2e2e39;
+    border-radius:16px;
+    padding:24px;
+    margin:30px 0;
+}
+
+.search-box{
+    display:flex;
+    gap:12px;
+    margin-top:25px;
+}
+
+.search-box input{
+    flex:1;
+    padding:14px 18px;
+    border-radius:10px;
+    border:1px solid #3b3b45;
+    background:#121218;
+    color:white;
+    font-size:15px;
+    outline:none;
+}
+
+.search-box input::placeholder{
+    color:#8a8a95;
+}
+
+.search-box input:focus{
+    border-color:#f97316;
+}
+
+.search-box button{
+    background:#f97316;
+    color:white;
+    border:none;
+    border-radius:10px;
+    padding:0 22px;
+    cursor:pointer;
+    font-weight:600;
+}
+
+.search-box button:hover{
+    background:#ea580c;
+}
+
+.chip-section{
+    margin-bottom:20px;
+}
+
+.chip-section h4{
+    color:white;
+    margin-bottom:12px;
+    font-size:15px;
+}
+
+.chips{
+    display:flex;
+    gap:10px;
+    flex-wrap:wrap;
+}
+
+.chip{
+    padding:10px 16px;
+    border-radius:25px;
+    border:1px solid #3b3b45;
+    background:#121218;
+    color:#d1d5db;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.chip:hover{
+    border-color:#f97316;
+}
+
+.chip.active{
+    background:#f97316;
+    color:white;
+    border-color:#f97316;
+}
